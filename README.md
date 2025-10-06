@@ -1,6 +1,6 @@
 # Some Examples for dspy
 
-This project demonstrates simple usage of the `dspy` library with different language models for text summarization and explanation.
+This project demonstrates simple usage of the `dspy` library with different language models for a wide range of uses.
 
 ## Dependencies
 
@@ -12,7 +12,12 @@ You will also need API keys for:
 - Google AI Studio (for Gemini models)
 - OpenRouter (for Longcat model)
 
-## Running the script
+## Running a script
+
+### More Detailed Information
+- Be sure to find the README.md for each individual script's requirements and for more information.
+
+### Generic installation
 
 1. Install dependencies:
     ```bash
@@ -31,12 +36,5 @@ You will also need API keys for:
 
 3. Run the script:
     ```bash
-    python conversational_ai.py
+    python conversational_ai/conversational_ai.py
     ```
-
-## What it does
-
-- Prompts the user for input in a loop.
-- Sends the input to a language model (Longcat via OpenRouter) to generate a response.
-- Prints the model's response.
-- Includes utility functions for summarization and explanation using different models.
